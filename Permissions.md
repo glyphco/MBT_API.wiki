@@ -1,7 +1,7 @@
 ##Superadmin
 
--can Ban user accounts
--can edit user info
+* can Ban user accounts
+* can edit user info
 
 ##Admin
 
